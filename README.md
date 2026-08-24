@@ -1,1 +1,123 @@
-# AieCreations
+# **AIE Creations by Mariu** 🚀
+---
+#
+Soy estudiante de la tecnicatura en "Desarrollo de Software" del IFTS N°29, perteneciente a la República Argentina 🇦🇷 :argentina:   
+Este proyecto lo realizo en 2026 para "Desarrollo de Sistemas Web - Front End". 
+En un presente tan diverso y con miras a un futuro totalmente incierto, todos los caminos en mi vida parecían indicarme que _"el futuro" está en aprender "código"_... 😉
+
+#
+## Sobre Mí ✨
+#
+
+Soy Mariü y mi proyecto es "AIE Creations". <br>
+Combino la lógica del software, el diseño UX/UI y una sólida formación en humanidades y psicomotricidad para crear soluciones tecnológicas con propósito.  En mi vida profesional hice un recorrido interdisciplinario que incluye la docencia, el coaching, la comunicación y el arte. Desde esa mirada, entiendo que el código informático y los mapas mentales comparten una misma esencia: estructuran la forma en que interactuamos con el mundo.  Hoy transformo esa versatilidad en productos digitales funcionales, humanos y sostenibles, aportando una perspectiva empática, curiosa y orientada a resolver problemas reales. 
+
+#
+## Instalación 🔧
+#
+
+_(No requiere instalación)_
+
+El formato de la página es _responsive_ aplica a todos los tamaños de dispositivo desde donde se navegue.🖥️💻📱
+
+#
+## Ejecutando las pruebas ⚙️
+#
+
+![Badge en Desarollo](https://img.shields.io/badge/STATUS-EN%20DESAROLLO-green)
+
+#
+## Despliegue 📦
+#
+
+https://mariu-lorenzo.vercel.app/
+
+[![Website shields.io](https://img.shields.io/website-up-down-green-red/http/shields.io.svg)](http://shields.io/)
+
+#
+## Construido con 🛠️
+#
+
+* ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+* ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+* ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+
+#
+## Versiones 📌
+#
+
+Esta página está disponible para todas las versiones de navegadores.
+
+#
+## **Autora** ✒️
+#
+* **Mariela Lorenzo**
+
+[MariuLorenzo](https://github.com/MariuLorenzo)
+
+<img src="https://avatars.githubusercontent.com/u/114081375?v=4" width=115><br><sub> Mariü Lorenzo </sub>
+
+#
+## Desarrollo del Proyecto 💡
+#
+* [MariuLorenzo](https://github.com/MariuLorenzo)
+
+#
+## Revisión del Proyecto 📁
+#
+
+
+#
+## Licencia 📄
+#
+Este proyecto está bajo mi Licencia ©️ 
+
+_(justificada con toda la frustración que genera este universo que aún no comprendo... jaja)_ ®️
+
+
+#
+😊 holis programador! 
+
+[![Ask Me Anything !](https://img.shields.io/badge/Ask%20me-anything-1abc9c.svg)](https://GitHub.com/Naereen/ama)
+
+(Contacta con la autora para detalles)
+
+#
+## Expresiones de Gratitud 🎁
+#
+* Comenta a otros sobre este proyecto 📢
+* Da las gracias públicamente 🤓!!
+
+[![saythanks](https://img.shields.io/badge/say-thanks-ff69b4.svg)](https://saythanks.io/to/kennethreitz)
+
+* Si ya sos programador@ o sos "senior", pasa a dejar tu apoyo a gente como yo, o sea, a los nuev@s en la matrix 💫💬
+
+#
+---
+* Haz comunidad y envía buenas vibras 🥰
+* Construye un futuro próspero y empático para el mundo ❤️🌎
+
+---
+
+«».
+
+---
+
+## Hi there👋
+🔭 I'm currently working on becoming the best version of myself.
+
+🌱 I'm currently learning software development.
+
+👯 I'm looking to collaborate on interesting projects.
+
+🤔 I'm looking for help with "fixing the world."
+
+💬 Ask me about...anything (?)
+
+📫 How to contact me: mariulorenzo@gmail.com
+
+😄 Pronouns: She.
+
+⚡ Fun fact: My favorite place is water. I love to swim.
+
+<!--**MariuLorenzo/MariuLorenzo** is a ✨ _special_ ✨ repository because you can read it in its READ-ME-->
